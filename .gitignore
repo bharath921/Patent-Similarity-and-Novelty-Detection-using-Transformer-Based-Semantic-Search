@@ -2,9 +2,6 @@
 __pycache__/
 *.pyc
 
-dl_set.csv
-patent_embeddings.csv
-patent_embeddings.npy
 train_patents.csv
 dev_patents.csv
 holdout_patents.csv
